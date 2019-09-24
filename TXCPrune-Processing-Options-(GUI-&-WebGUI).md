@@ -34,20 +34,14 @@ On the other hand, if you have a long and detailed route and retain only 10% of 
 
 **File Prefix**: These characters will be added to the beginning of the filename.  If you device lists routes in alphabetic order, you can strategically choose the prefix so that you can keep your split .tcx files grouped together on the device and easily find them.
 
+## Clean the output files
 
-  `--maxpoints <# of Trackpoints in each output file>`      [Default: --maxpoints 500]
+** * Strip all "Generic" CoursePoints:** CoursePoints are turn directions (left, right, straight, etc) and "Generic" CoursePoints are custom turn directions or points of interest added by route designers.  Some devices cannot properly handle or display these. In those cases, you can remove them so as to reduce file size.
 
-  `--percent <pct 0-100 of Trackpoints to retain>`          [Specify --maxpoints OR --percent, not both]
+** * Remove or Trime Notes:** CoursePoints can have Notes, added by the route designer to give more details or (for example) detailed information about a Point of Interest.  Some devices cannot display Notes, or can only display a few characters.  In those cases you can eliminate or trim Notes so as to save on file size.
 
-  `--cleancourse`   Strip all Generic CoursePoints.         [Default: No cleancourse]
-
-  `--nocleannotes`  Do not eliminate all Notes in CoursePoints. [Default: Eliminate all Notes]
-
-  `--trimnotes`     Trim notes to 32 characters and remove any potentially troublesome characters (also forces --nocleannotes)
-
-_=======> See a detailed explanation of Notes and Generic CoursePoints--and why you might want to remove OR retain them for your device--at the [What TCXPrune Does and Why page](https://github.com/bhugh/tcxprune/wiki/What-TCXPrune-Does-and-Why)._
-
-  `--prefix <string>`   Prefix output filenames with this string [Default: vp_]
+## Choose the document
   
- * Input filename: TCXPrune should be able to process any .tcx file
+** * Input filename:** TCXPrune should be able to process any .tcx file.  Just click **Browse** and navigate to the file you wish to process.  Output files will be placed in the same directory and will have a prefix added.  (The prefix can be specified above.)
 
+**NOTE:** The "Browse" function is not yet working in the Web GUI version of TCXPrune.  If you are using a Web GUI, you will need to type the _path_ (relative to the directory vprune.py started in) and _filename_ of the file you would like to process.  **WebGUI Pro tip #1:** Start vprune.py in the same directory as the .tcx file you wish to process. **WebGUI Pro tip #2:** Rename the .tcx file to something short and sweet, such as "lakeroute.tcx" - easier to type and less opportunity for typos.
