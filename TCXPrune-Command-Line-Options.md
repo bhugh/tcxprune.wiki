@@ -40,6 +40,8 @@ Typical usage examples:
 
   `--trimnotes`     Trim notes to 32 characters and remove any potentially troublesome characters (also forces --nocleannotes)
 
+---->  See detailed explanation of Notes and Generic CoursePoints--and why you might want to remove OR retain them for your device--at https://github.com/bhugh/tcxprune/wiki/What-TCXPrune-Does-and-Why
+
   `--prefix <string>`   Prefix output filenames with this string [Default: vp_]
   
   `--gui`               Force GUI mode
