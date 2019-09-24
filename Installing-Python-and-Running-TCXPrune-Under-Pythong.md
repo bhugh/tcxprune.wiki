@@ -27,14 +27,17 @@ Installation steps:
 
 `pip install PYSimpleGUIWeb==0.28.1`
 
-
-The first two libraries are needed for all versions.  The second two are needed to run the windowed GUI and web GUI versions if you would like to use those options.
+The first two libraries are needed for all versions.  The second two are needed to run the windowed GUI and web GUI versions, respectively.
 
 Instead of the above commands, you can simply run:
 
 `pip install -r requirements.txt`
 
 _requirements.txt_ is a file included in the vprune distribution.
+
+**Troubleshooting:** If some or all of the _pip_ command above do not complete or give an error, it is probably because you do not have the required packages installed on your device or as part of your Python install.  You may need to use commands such as _pkg install libxml2_ to install the needed packages.
+
+See some troubleshooting tips on the Install on Android/Termux page.
 
 **3. Depending on your operating system, you may be able to double-click vprune.py to run it.** If you do this it will try to start in GUI mode, if that is possible.  
 
