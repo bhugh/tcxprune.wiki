@@ -4,6 +4,9 @@ Once you have it set up, it's quite easy and quick to use.
 
 The advantage of this method is that you can split, prune, and trim .tcx files anywhere, on the road, in remote locations, even if you have no internet connection, simply using TCXPrune on your Android device.
 
+###Running TCXPrune on other Unix environments
+Termux under Android is a Unix environment.  So the following instructions may be useful for running TXCPrune under any Unix or Unix-like environment (MacOS, etc). The main difference is that under Termux, only the Web GUI will operate.  Under most Unix systems, the normal GUI should work (OR the Web GUI OR the command line option - all should work and you can choose which to use).
+
 ## Step by step instructions for installing and running TCXPrune on an Android device
  
  1. Install [Termux](https://termux.com/) from the [Play Store](https://play.google.com/store/apps/details?id=com.termux&hl=en) or [F-Droid](https://f-droid.org/packages/com.termux/)
