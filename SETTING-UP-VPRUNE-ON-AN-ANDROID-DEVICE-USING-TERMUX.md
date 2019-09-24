@@ -4,8 +4,10 @@ Once you have it set up, it's quite easy and quick to use.
 
 The advantage of this method is that you can split, prune, and trim .tcx files anywhere, on the road, in remote locations, even if you have no internet connection, simply using TCXPrune on your Android device.
 
-###Running TCXPrune on other Unix environments
-Termux under Android is a Unix environment.  So the following instructions may be useful for running TXCPrune under any Unix or Unix-like environment (MacOS, etc). The main difference is that under Termux, only the Web GUI will operate.  Under most Unix systems, the normal GUI should work (OR the Web GUI OR the command line option - all should work and you can choose which to use).
+### Using these instructions to get TCXPrune running TCXPrune in other Unix environments
+Termux under Android is a Unix environment.  So the following instructions, perhaps with some variation, may be useful for running TXCPrune under any Unix or Unix-like environment (MacOS, etc). 
+
+The main difference will be this: Under Termux, only the Web GUI will operate.  Under most Unix systems, the normal GUI will work (along with the Web GUI _and_ the command line options - all will work and you can choose which to use).
 
 ## Step by step instructions for installing and running TCXPrune on an Android device
  
@@ -25,13 +27,13 @@ Some of the above commands may take a few minutes to complete--or even more than
     
 3. Once python is installed you can use pip to install the usual packages (as explained on the "Run under Python" page):
  
-`pip install docopt`
+      `pip install docopt`
 
-`pip install lxml==4.4.1`
+      `pip install lxml==4.4.1`
 
-`pip install PYSimpleGUI==4.2.0`
+      `pip install PYSimpleGUI==4.2.0`
 
-`pip install PYSimpleGUIWeb==0.28.1`
+      `pip install PYSimpleGUIWeb==0.28.1`
          
 4. You'll want access to your Android file system.  Here is how:
  
@@ -39,7 +41,7 @@ Some of the above commands may take a few minutes to complete--or even more than
      
  B. Within Termux, issue this command at the command line:
      
-`termux-setup-storage` 
+      `termux-setup-storage` 
       
  C. More details here: https://wiki.termux.com/wiki/FAQ
      
@@ -49,27 +51,27 @@ You have two choices for running vprune:
  
  A. Run at the Termux command line: 
  
-`cd /sdcard/download`
+      `cd /sdcard/download`
 
-`python vprune.py sample.tcx`
+      `python vprune.py sample.tcx`
      
 See "Command Line Usage Examples" below for more options.
     
  B.  Run in the web GUI:
  
-`cd /sdcard/download`
+      `cd /sdcard/download`
 
-`python vprune.py`
+      `python vprune.py`
      
 VPrune will start, should indicate the Web GUI is engaged, and print instructions for accessing it.
      
-Now switch out of Termux (leaving it running) and start your Android device's web browser.  Navigate to this URL:
+Now switch out of Termux (leaving it running) and start your Android device's web browser.  in your web browser, navigate to this URL:
            
-`localhost:8081`
+      `localhost:8081`
      
 When that web page loads, you should see the VPrune GUI.  Choose your options, enter the name of the file to process under "Choose the Document", and press "Process File".
      
 ## Notes about the Web GUI
-- VPrune looks in the directory where it is started for the .tcx file. If you start with vprune.py and the sample.tcx file in the same directory it is much easier
+- VPrune looks in the directory where it is started for the .tcx file.  This is true even if you are operating TCXPrune via the Web GUI. So . . . if you start with vprune.py and the sample.tcx file in the same directory it is much easier and you won't have to type long directory names.
 
-- Unfortunately the "Browse" button does not work (yet), so you cannot select the desired file from a list, but must manually type the name.
+- Unfortunately in the Web GUI version the "Browse" button does not work (yet), so you cannot click a few buttons and select the desired file from a list. Instead, you must manually type the filename--and the directory name or full path to the file, if it is not in the same directory where you started _vprune.py_.
