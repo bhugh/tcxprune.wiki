@@ -14,3 +14,4 @@ In addition, VPrune runs [online in a web page on Repl.it](https://repl.it/@bhug
 
  - The GUI window allows you to choose all the same options you can choose on the command line--so you can do it either way
 
+_More detailed instructions about getting the app up and running, and the various options, in the Wiki Pages linked to the right._
