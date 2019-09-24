@@ -8,7 +8,7 @@ In remove Trackpoints, vprune simply deletes points randomly. It does not attemp
 
 Every CoursePoint (ie, point with turn-by-turn direction) must have an corresponding Trackpoint. So Trackpoints that correspond to spots with a turn-by-turn direction are never removed.
 
-Via the entrt screen or command line, you can specify --percent to remove a percentage of Trackpoints.  So, for example, --percent 100 will leave all Trackpoints in place, while --percent 0 will remove all Trackpoints except those corresponding to a turn (remember, those can't be removed or the file won't work any more).
+Via the GUI screen or the command line option, you can specify --percent to remove a percentage of Trackpoints.  So, for example, --percent 100 will leave all Trackpoints in place, while --percent 0 will remove all Trackpoints except those corresponding to a turn (remember, those can't be removed or the file won't work any more).
 
 VPrune can also, optionally, split the file into several segments.  This allows the resulting files to be smaller and have better fidelity on the map.
 
