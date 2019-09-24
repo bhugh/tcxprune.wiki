@@ -25,20 +25,25 @@ Typical usage examples:
   `-h --help`     Show detailed help text (similar to this page).
 
   `--maxturns <max # of turns/CoursePoints before file is split>`  [Default: --maxturns 80]
+
   `--split <# of files to split into>`                             [Specify --maxturns OR --split, not both]
 
   `--overlap_num <# of turns to overlap when splitting files>`     [Default: 1 - so last turn in first file is the first turn in the second file, etc]
 
   `--maxpoints <# of Trackpoints in each output file>`      [Default: --maxpoints 500]
+
   `--percent <pct 0-100 of Trackpoints to retain>`          [Specify --maxpoints OR --percent, not both]
 
-  `--cleancourse`   Strip all Generic CoursePoints.      [Default: No cleancourse]
+  `--cleancourse`   Strip all Generic CoursePoints.         [Default: No cleancourse]
+
   `--nocleannotes`  Do not eliminate all Notes in CoursePoints. [Default: Eliminate all Notes]
+
   `--trimnotes`     Trim notes to 32 characters and remove any potentially troublesome characters (also forces --nocleannotes)
 
   `--prefix <string>`   Prefix output filenames with this string [Default: vp_]
   
   `--gui`               Force GUI mode
+
   `--webgui`            Force WebGUI mode (access via web browser at URL localhost:8081)  
   
       
