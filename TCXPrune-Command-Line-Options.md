@@ -40,7 +40,7 @@ Typical usage examples:
 
   `--trimnotes`     Trim notes to 32 characters and remove any potentially troublesome characters (also forces --nocleannotes)
 
-     _=======> See a detailed explanation of Notes and Generic CoursePoints--and why you might want to remove OR retain them for your device--at the [What TCXPrune Does and Why page](https://github.com/bhugh/tcxprune/wiki/What-TCXPrune-Does-and-Why)._
+_=======> See a detailed explanation of Notes and Generic CoursePoints--and why you might want to remove OR retain them for your device--at the [What TCXPrune Does and Why page](https://github.com/bhugh/tcxprune/wiki/What-TCXPrune-Does-and-Why)._
 
   `--prefix <string>`   Prefix output filenames with this string [Default: vp_]
   
