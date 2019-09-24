@@ -1,7 +1,8 @@
 The instructions below detail how to give commands to TCXPrune when using it on the command line, and what each option does.
 
 ## COMMAND LINE USAGE EXAMPLES
-  vprune INPUTFILE - ie, run with default settings, will clean Notes from entries, split the files, and eliminate Trackpoints as needed to create a series of files that should upload/run OK with a Lezyne GPS device
+  `vprune INPUTFILE`
+run with default settings, will clean Notes from entries, split the files, and eliminate Trackpoints as needed to create a series of files that should upload/run OK with a Lezyne GPS device
   vprune routefile.tcx
   vprune --maxturns 100 --maxpoints 1000 --cleancourse --nocleannotes routefile.tcx
   vprune --maxturns 60 --maxpoints 400 --prefix new_ routefile.tcx 
