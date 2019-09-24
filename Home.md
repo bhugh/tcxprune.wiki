@@ -1,6 +1,8 @@
 VPrune prunes and splits .tcx files to make them more compatible with Lezyne and other GPS devices that are unable to handle large and complex files.
 
-VPrune can be run from the command line OR as a windows program (Windows) OR via web interface (Android or Windows)
+VPrune can be run as a **command line program** in (Windows and most Unix systems) OR as a **windows program with a GUI** (Windows and most Unix systems) OR **via web GUI interface** (Android, Windows, most Unix systems).
+
+In addition, VPrune runs [online in a web page on Repl.it](https://repl.it/@bhugh/TCXPrune) - which is a great way to give the app a quick try.
 
 ![](https://user-images.githubusercontent.com/2321668/63480757-aff8e000-c458-11e9-913b-3a2edda90dc4.png)
 
