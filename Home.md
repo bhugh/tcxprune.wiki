@@ -6,7 +6,7 @@ VPrune prunes and splits .tcx files to make them more compatible with Lezyne and
 
 * [vprune-console.exe](https://github.com/bhugh/tcxprune/releases/download/v1.1.5/vprune-console.exe) - what advanced/programmer-type Windows users might want. [Check this page for command line options and how-tos](https://github.com/bhugh/tcxprune/wiki/TCXPrune-Command-Line-Options)
 
-* [vprune.py](https://github.com/bhugh/tcxprune/releases/download/v1.1.5/vprune.py) -  a version that you can run under Python, meaning it can run on any Unix, Mac, Android, etc system that can run Python.[Check this page to get it working under Python.](https://github.com/bhugh/tcxprune/wiki/Installing-Python-and-Running-TCXPrune-Under-Python)
+* [vprune.py](https://github.com/bhugh/tcxprune/releases/download/v1.1.5/vprune.py) -  a version that you can run under Python, meaning it can run on any Unix, Mac, Android, etc system that can run Python. [Check this page to get it working under Python.](https://github.com/bhugh/tcxprune/wiki/Installing-Python-and-Running-TCXPrune-Under-Python)
 
 ## How TCXPrune can run
 
