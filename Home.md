@@ -2,7 +2,7 @@ VPrune prunes and splits .tcx files to make them more compatible with Lezyne and
 
 ## Downloading TCXPrune
 
-* [vprune.exe](https://github.com/bhugh/tcxprune/releases/download/v1.1.5/vprune.exe) - what most Windows users will want
+* [vprune.exe](https://github.com/bhugh/tcxprune/releases/download/v1.1.5/vprune.exe) - what most Windows users will want.  Just download the .exe file and double-click to run it.  The first time you run it, you might have to deal with some Windows pop-up screens telling you to be careful running .exe files.
 
 * [vprune-console.exe](https://github.com/bhugh/tcxprune/releases/download/v1.1.5/vprune-console.exe) - what advanced/programmer-type Windows users might want. [Check this page for command line options and how-tos](https://github.com/bhugh/tcxprune/wiki/TCXPrune-Command-Line-Options)
 
