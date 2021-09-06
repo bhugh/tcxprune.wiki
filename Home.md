@@ -20,9 +20,9 @@ In addition, VPrune runs [online in a web page on Repl.it](https://repl.it/@bhug
 
  - If you simply start (or double click on) vprune.py/vprune.exe, a window will pop up - you can choose the file to process and other options
   
- - Some environments, such as Android, can't run the program in GUI mode.  In that case you can run the program as a command line program OR you can use a web gui.  Start the program with command _vprune.py --webgui_ or similar (). When using the web version, a web window with the GUI should open automatically.  If it doesn't, you can open a browser on your device and navigate to localhost:8081 or 127.0.0.1:8081
+ - Some environments, such as Android, can't run the program in GUI mode.  In that case you can run the program as a command line program OR you can use a web gui.  Start the program with command _vprune.py --webgui_ or similar (see the pages on [getting TXCPrune running under Python](https://github.com/bhugh/tcxprune/wiki/Installing-Python-and-Running-TCXPrune-Under-Python) and [command line options](https://github.com/bhugh/tcxprune/wiki/TCXPrune-Command-Line-Options)). When using the web version, a web window with the GUI should open automatically.  If it doesn't, you can open a browser on your device and navigate to localhost:8081 or 127.0.0.1:8081
 
- - If you start vprune.exe from the command line with arguments (as described on command line options page), it will run as a command line program
+ - If you start vprune.exe from the command line with arguments (as described on the [command line options page](https://github.com/bhugh/tcxprune/wiki/TCXPrune-Command-Line-Options)), it will run as a command line program
 
  - The GUI window allows you to choose all the same options you can choose on the command line--so you can do it either way
 
